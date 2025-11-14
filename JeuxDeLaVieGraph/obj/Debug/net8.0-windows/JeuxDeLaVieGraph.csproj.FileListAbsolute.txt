@@ -1,0 +1,16 @@
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\bin\Debug\net8.0-windows\JeuxDeLaVieGraph.exe
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\bin\Debug\net8.0-windows\JeuxDeLaVieGraph.deps.json
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\bin\Debug\net8.0-windows\JeuxDeLaVieGraph.runtimeconfig.json
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\bin\Debug\net8.0-windows\JeuxDeLaVieGraph.dll
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\bin\Debug\net8.0-windows\JeuxDeLaVieGraph.pdb
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\JeuxDeLaVieGraph.Form1.resources
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\JeuxDeLaVieGraph.csproj.GenerateResource.cache
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\JeuxDeLaVieGraph.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\JeuxDeLaVieGraph.AssemblyInfoInputs.cache
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\JeuxDeLaVieGraph.AssemblyInfo.cs
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\JeuxDeLaVieGraph.csproj.CoreCompileInputs.cache
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\JeuxDeLaVieGraph.dll
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\refint\JeuxDeLaVieGraph.dll
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\JeuxDeLaVieGraph.pdb
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\JeuxDeLaVieGraph.genruntimeconfig.cache
+C:\Users\pablo\Documents\CNAM\Cours_Dev\JeuxDeLaVieGraph\JeuxDeLaVieGraph\obj\Debug\net8.0-windows\ref\JeuxDeLaVieGraph.dll

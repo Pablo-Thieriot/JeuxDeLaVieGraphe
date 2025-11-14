@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|c:\\users\\pablo\\documents\\cnam\\cours_dev\\jeuxdelaviegraph\\jeuxdelaviegraph\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|solutionrelative:jeuxdelaviegraph\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|c:\\users\\pablo\\documents\\cnam\\cours_dev\\jeuxdelaviegraph\\jeuxdelaviegraph\\controls\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|solutionrelative:jeuxdelaviegraph\\controls\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|c:\\users\\pablo\\documents\\cnam\\cours_dev\\jeuxdelaviegraph\\jeuxdelaviegraph\\controls\\childpicturebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|solutionrelative:jeuxdelaviegraph\\controls\\childpicturebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|c:\\users\\pablo\\documents\\cnam\\cours_dev\\jeuxdelaviegraph\\jeuxdelaviegraph\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|solutionrelative:jeuxdelaviegraph\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|c:\\users\\pablo\\documents\\cnam\\cours_dev\\jeuxdelaviegraph\\jeuxdelaviegraph\\controls\\childlabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|solutionrelative:jeuxdelaviegraph\\controls\\childlabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|c:\\users\\pablo\\documents\\cnam\\cours_dev\\jeuxdelaviegraph\\jeuxdelaviegraph\\controls\\coords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|solutionrelative:jeuxdelaviegraph\\controls\\coords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\jeuxdelaviegraph\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B206431-1456-4E63-AC62-776E83206DDA}|JeuxDeLaVieGraph\\JeuxDeLaVieGraph.csproj|solutionrelative:jeuxdelaviegraph\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 342,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Program.cs",
+              "RelativeDocumentMoniker": "JeuxDeLaVieGraph\\Program.cs",
+              "ToolTip": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Program.cs",
+              "RelativeToolTip": "JeuxDeLaVieGraph\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:39:25.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChildLabel.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Controls\\ChildLabel.cs",
+              "RelativeDocumentMoniker": "JeuxDeLaVieGraph\\Controls\\ChildLabel.cs",
+              "ToolTip": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Controls\\ChildLabel.cs",
+              "RelativeToolTip": "JeuxDeLaVieGraph\\Controls\\ChildLabel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:45:36.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Coords.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Controls\\Coords.cs",
+              "RelativeDocumentMoniker": "JeuxDeLaVieGraph\\Controls\\Coords.cs",
+              "ToolTip": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Controls\\Coords.cs",
+              "RelativeToolTip": "JeuxDeLaVieGraph\\Controls\\Coords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:58:28.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Form1.cs",
+              "RelativeDocumentMoniker": "JeuxDeLaVieGraph\\Form1.cs",
+              "ToolTip": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Form1.cs [Conception]",
+              "RelativeToolTip": "JeuxDeLaVieGraph\\Form1.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:56:00.507Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Form1.cs",
+              "RelativeDocumentMoniker": "JeuxDeLaVieGraph\\Form1.cs",
+              "ToolTip": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Form1.cs",
+              "RelativeToolTip": "JeuxDeLaVieGraph\\Form1.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAwGoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:57:15.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChildPictureBox.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Controls\\ChildPictureBox.cs",
+              "RelativeDocumentMoniker": "JeuxDeLaVieGraph\\Controls\\ChildPictureBox.cs",
+              "ToolTip": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Controls\\ChildPictureBox.cs",
+              "RelativeToolTip": "JeuxDeLaVieGraph\\Controls\\ChildPictureBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:45:50.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Controls\\Game.cs",
+              "RelativeDocumentMoniker": "JeuxDeLaVieGraph\\Controls\\Game.cs",
+              "ToolTip": "C:\\Users\\pablo\\Documents\\CNAM\\Cours_Dev\\JeuxDeLaVieGraph\\JeuxDeLaVieGraph\\Controls\\Game.cs",
+              "RelativeToolTip": "JeuxDeLaVieGraph\\Controls\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:58:26.55Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
